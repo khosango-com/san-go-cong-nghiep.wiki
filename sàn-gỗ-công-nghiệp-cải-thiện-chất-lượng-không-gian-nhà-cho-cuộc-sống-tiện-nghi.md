@@ -7,8 +7,8 @@ Một ngôi nhà được thiết kế hợp lý tối ưu những nhu cầu c�
 – Trong phòng tắm: Sử dụng kính, kim loại, gốm và gỗ để tạo cảm giác hiện đại. Nếu bạn có phụ kiện phòng tắm hiện đại hãy lắp sàn gạch truyền thống để cho một cái nhìn trung hòa phong cách.
 – Trong phòng khách: Nếu bạn có các tính năng kiến ​​trúc truyền thống như sofa và đèn chùm cổ điển, hãy thêm dưới sofa một tấm thảm chân tươi sàn có màu trung tính luôn là cách hài hòa trong bố trí.
 
-Chuyển sang đồ nội thất [url="http://www.khosango.com/"][B]sàn gỗ[/B][/url] đa năng là một cách để tiết kiệm không gian tối ưu và điều này cho một cái nhìn lớn hơn vào nội thất nhà bạn. Có rất nhiều lựa chọn cho phép bạn tối ưu không gian như sử dụng một chiếc ghế giống giường hoặc bàn trung tâm như là không gian uống trà để làm ẩn đi sự bề bộn xung quanh.
-sàn gỗ công nghiệp lót sàn phòng khách
+Chuyển sang đồ nội thất <a href="http://www.khosango.com/">sàn gỗ</a> đa năng là một cách để tiết kiệm không gian tối ưu và điều này cho một cái nhìn lớn hơn vào nội thất nhà bạn. Có rất nhiều lựa chọn cho phép bạn tối ưu không gian như sử dụng một chiếc ghế giống giường hoặc bàn trung tâm như là không gian uống trà để làm ẩn đi sự bề bộn xung quanh.
+<a href="http://www.khosango.com/san-go-cong-nghiep-gia-re">sàn gỗ công nghiệp giá rẻ</a> lót sàn phòng khách
 
 ![](http://www.khosango.com/image/data/Tin_tuc/san-go-go-vap/san-go-quan-go-vap-2.jpg)
 
